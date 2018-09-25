@@ -10,15 +10,15 @@ The case study of using CI-Entity is demonstrated as Human Resources Development
 ## Pros and Cons
 ### Pros
 
-Entity interface is easily to construct, just create table or view and a few lines of code.
-Easily creating searching conditions input group, filter-row, for each entity.
-Easily creating select2 component if a column is foreign key.
-Datetime, date and time data type is automatically create datetime picker at front-end.
-Automatically create validations rules for each attributes (table's column).
-If a table structure have changed, column added or deleted, CI-Entity will be changed interface automatically.
-Table and column name will not be disclosed to the public by using _POST and _GET method via AJAX.
+* Entity interface is easily to construct, just create table or view and a few lines of code.
+* Easily creating searching conditions input group, filter-row, for each entity.
+* Easily creating select2 component if a column is foreign key.
+* Datetime, date and time data type is automatically create datetime picker at front-end.
+* Automatically create validations rules for each attributes (table's column).
+* If a table structure have changed, column added or deleted, CI-Entity will be changed interface automatically.
+* Table and column name will not be disclosed to the public by using _POST and _GET method via AJAX.
 
 
 ### Cons
 
-Only supports MS SQL Server.
+* Only supports MS SQL Server.
