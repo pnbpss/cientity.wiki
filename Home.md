@@ -7,7 +7,7 @@ The case study of using CI-Entity is demonstrated as Human Resources Development
 
 
 
-## Pros and Cons of CI-Entity
+## Pros and Cons
 ### Pros
 
 Entity interface is easily to construct, just create table or view and a few lines of code.
